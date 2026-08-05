@@ -108,7 +108,7 @@ const chapter3 = {
     {
       name: "Level 7: Pressed Too Hard",
       map: [
-        "....................",
+        "..........###.......",
         "#S#.................",
         "###..1...Gggg...F...",
         "#.#.###..........#..",
@@ -148,8 +148,8 @@ const chapter3 = {
     "..............#####.",
     "..0FF0..............",
     "..####......E#......",
-    "IIII....1..E.....00.",
-    "......EE0FF...3..00.",
+    "IIII....1..E.....0..",
+    "......EE0FF...3..0..",
     "..III.....##...EE.Gg",
     "...4...E..##..###.gg",
     "0#F.......##....III.",
@@ -159,6 +159,24 @@ const chapter3 = {
   ],
   spikeTriggers: [-1, -1, -2, -1, -1]
 },
+{
+  name: "Level 10: The Eraser",
+  map: [
+    "IIIIII....IIIIIIII..",
+    ".S....1....2.....3..",
+    "###EEEE.EEEEE.EEEEEE",
+    "..................E.",
+    "....IIIIII.......E..",
+    "..............4..E..",
+    "EEEEE.EEFF.EEEE.EEE.",
+    ".E........Gg........",
+    ".E......IIggII......",
+    ".5..................",
+    "EEEE.EEE.EEEE.EEFFED",
+    "IIIIIIIIIIIIIIIIIIII"
+  ],
+  spikeTriggers: [-1, -1, -2, -6, -1]
+}
   ],
   bonusLevel: {
     name: "Bonus: Sketch Master",
